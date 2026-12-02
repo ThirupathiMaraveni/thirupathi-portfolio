@@ -1,64 +1,38 @@
-Thirupathi Maraveni | Personal Portfolio
+# Thirupathi Maraveni — Personal Portfolio
 
-🌐 Live Website: https://thirupathi-maraveni-portfolio.netlify.app
+**Live Website (Netlify):** https://thirupathi-maraveni-portfolio.netlify.app
 
-A personal portfolio website showcasing my journey as a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
+Personal portfolio for Thirupathi Maraveni, a B.Tech Computer Science and Engineering (AI/ML) student at Lovely Professional University, tailored for software engineering and AI/ML internships.
 
-👨‍💻 About
+## Overview
 
-This portfolio introduces my background, technical skills, education, certifications, projects, and professional interests.
+- **Hero & Quick Links:** Role summary, internship availability, GitHub, LinkedIn, and direct contact
+- **Selected Work:** Production-deployed projects with live demos and source repositories
+- **Technical Skills:** Languages, web frameworks, AI/ML & databases, and cloud/DevOps tools
+- **Education & Involvement:** Academic timeline and campus activities
+- **Certifications & Contact:** Verified credentials and direct contact options
 
-It is designed to provide a simple and accessible overview of my work and career journey.
+## Featured Projects
 
-✨ Features
+1. **Vernacular — Learn in Your Language**
+   AI-powered primary-school teaching assistant translating lessons and spoken explanations across 21 languages with a 10-step translation pipeline, multi-signal quality flagging, teacher review workflows, and BLEU/chrF evaluation (`sacrebleu`).
+   - [Live Demo](https://vernacular-one.vercel.app) · [Source Code](https://github.com/ThirupathiMaraveni/Vernacular---Learn-your-Language)
 
-- Professional introduction and profile section
-- Education and academic background
-- Technical skills and technologies
-- Featured projects with live demos
-- Certifications and achievements
-- Contact and social media links
-- Responsive website design
+2. **Mendverse AI — Repair Intelligence**
+   Image-based object identification and damage analysis tool powered by the Google Gemini API, generating repair, reuse, and recovery guidance with PDF export and SQLite history.
+   - [Live Demo](https://mendverse-ai.streamlit.app/) · [Source Code](https://github.com/ThirupathiMaraveni/MENDVERSE-AI)
 
-🛠️ Technologies Used
+3. **CareerLens — Career Recommendation**
+   Web application evaluating user profiles and academic interests to suggest relevant career paths through a responsive Flask interface.
+   - [Live Demo](https://career-lens-m1aiuxm37-akhi25.vercel.app) · [Source Code](https://github.com/ThirupathiMaraveni/CareerLens)
 
-- HTML5
-- CSS3
-- JavaScript
+## Tech Stack
 
-🚀 Featured Projects
+- Static HTML5, CSS3, and vanilla JavaScript (zero build step)
 
-Mendverse AI
+## Connect
 
-AI-powered object identification and repair intelligence platform.
-
-"Live Demo" (https://mendverse-ai.streamlit.app/)
-
-CareerLens
-
-Career recommendation platform that helps users explore suitable career paths.
-
-"Live Demo" (https://career-lens-m1aiuxm37-akhi25.vercel.app/)
-
-Vernacular — Learn in Your Language
-
-AI-powered primary-school teaching assistant that translates lessons and spoken explanations across 21 languages with multi-signal quality verification, teacher review workflows, and BLEU/chrF evaluation.
-
-[Live Demo](https://vernacular-one.vercel.app) · [Source Code](https://github.com/ThirupathiMaraveni/Vernacular---Learn-your-Language)
-
-🌍 Connect With Me
-
-- Portfolio: https://thirupathi-maraveni-portfolio.netlify.app
-- LinkedIn: https://www.linkedin.com/in/thirupathimaraveni
-- GitHub: https://github.com/ThirupathiMaraveni
-- Email: thirupathimaraveni21@gmail.com
-
-📌 Deployment
-
-This portfolio is deployed using Netlify.
-
----
-
-⭐ If you like this project, feel free to explore my work and connect with me!
-
-Created by Thirupathi Maraveni
+- **Portfolio:** https://thirupathi-maraveni-portfolio.netlify.app
+- **GitHub:** https://github.com/ThirupathiMaraveni
+- **LinkedIn:** https://www.linkedin.com/in/thirupathimaraveni
+- **Email:** thirupathimaraveni21@gmail.com

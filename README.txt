@@ -12,18 +12,16 @@ publish directly to a static host.
 
 ABOUT THE SITE
 --------------
-This portfolio highlights my background as a B.Tech Computer Science and
-Engineering (AI/ML) student at Lovely Professional University, along with my
-technical toolkit, featured projects, academic history, certifications, and
-campus involvement.
+This portfolio presents my background as a B.Tech Computer Science and
+Engineering (AI/ML) student at Lovely Professional University, tailored for
+software engineering and AI/ML internship and entry-level job applications.
 
 Sections included in index.html:
-- Hero & Introduction: Overview, quick links (LinkedIn, GitHub, Email), and portrait
-- About: Academic background and focus areas
-- Skills & Strengths: Languages, web technologies, frameworks, databases, DevOps/cloud tools, and core foundations
-- Projects: Hands-on web and AI applications with live demos and source links
-- Education & Certifications: Academic timeline and completed credentials
-- Activities & Contact: Campus involvement and direct contact details
+- Hero & Introduction: Role focus, internship availability, quick contact links, and portrait
+- Projects: Production-deployed web and AI applications with live demos and source repos
+- Technical Skills: Languages, web frameworks, AI/ML & databases, and cloud/DevOps tools
+- About & Credentials: Academic background, education timeline, and campus involvement
+- Certifications & Contact: Verified credentials and direct contact options
 
 
 FOLDER STRUCTURE
@@ -38,27 +36,27 @@ profile image loads properly.
 
 FEATURED PROJECTS
 -----------------
-1. CareerLens — Career Recommendation Platform
-   Analyzes user profiles through an interactive web interface to recommend
-   suitable career paths and help users explore opportunities.
-   Tech: Python, Flask, HTML, CSS, Vercel
-   Live Demo: https://career-lens-m1aiuxm37-akhi25.vercel.app
-   Source:    https://github.com/ThirupathiMaraveni/CareerLens
-
-2. Mendverse AI — Object Identification & Repair Intelligence
-   Identifies objects and analyzes damage from uploaded images using Gemini AI,
-   offering repair, reuse, and recovery guidance with downloadable PDF reports.
-   Tech: Python, Streamlit, Google Gemini API, SQLite
-   Live Demo: https://mendverse-ai.streamlit.app/
-   GitHub:    https://github.com/ThirupathiMaraveni
-
-3. Vernacular — Learn in Your Language
+1. Vernacular — Learn in Your Language
    An AI-powered primary-school teaching assistant that translates lessons and
    spoken explanations across 21 languages using a 10-step pipeline, multi-signal
    quality checks, teacher review workflows, speech studio, and BLEU/chrF evaluation.
    Tech: React, TypeScript, FastAPI, Python, SQLAlchemy, Tailwind CSS
    Live Demo: https://vernacular-one.vercel.app
    Source:    https://github.com/ThirupathiMaraveni/Vernacular---Learn-your-Language
+
+2. Mendverse AI — Object Identification & Repair Intelligence
+   Identifies objects and analyzes damage from uploaded images using Gemini AI,
+   offering repair, reuse, and recovery guidance with downloadable PDF reports.
+   Tech: Python, Streamlit, Google Gemini API, SQLite
+   Live Demo: https://mendverse-ai.streamlit.app/
+   Source:    https://github.com/ThirupathiMaraveni/MENDVERSE-AI
+
+3. CareerLens — Career Recommendation Platform
+   Analyzes user profiles through an interactive web interface to recommend
+   suitable career paths and help users explore opportunities.
+   Tech: Python, Flask, HTML, CSS, Vercel
+   Live Demo: https://career-lens-m1aiuxm37-akhi25.vercel.app
+   Source:    https://github.com/ThirupathiMaraveni/CareerLens
 
 
 PREVIEWING LOCALLY
