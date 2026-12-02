@@ -4,8 +4,8 @@ THIRUPATHI MARAVENI — PERSONAL PORTFOLIO
 Live Site:   https://thirupathi-portfolio-one.vercel.app
 GitHub Repo: https://github.com/ThirupathiMaraveni/thirupathi-portfolio
 
-Responsive, zero-dependency static portfolio tailored for Software Engineering
-and AI/ML internship and entry-level job applications.
+Responsive, zero-dependency static portfolio tailored for Web Development,
+Software Engineering, and AI/ML internship and entry-level job applications.
 
 
 OVERVIEW
