@@ -1,6 +1,6 @@
 # Thirupathi Maraveni — Personal Portfolio
 
-**Live Website (Netlify):** https://thirupathi-maraveni-portfolio.netlify.app
+**Live Website (Vercel):** https://thirupathi-portfolio-one.vercel.app
 
 Personal portfolio for Thirupathi Maraveni, a B.Tech Computer Science and Engineering (AI/ML) student at Lovely Professional University, tailored for software engineering and AI/ML internships.
 
@@ -32,7 +32,7 @@ Personal portfolio for Thirupathi Maraveni, a B.Tech Computer Science and Engine
 
 ## Connect
 
-- **Portfolio:** https://thirupathi-maraveni-portfolio.netlify.app
+- **Portfolio:** https://thirupathi-portfolio-one.vercel.app
 - **GitHub:** https://github.com/ThirupathiMaraveni
 - **LinkedIn:** https://www.linkedin.com/in/thirupathimaraveni
 - **Email:** thirupathimaraveni21@gmail.com

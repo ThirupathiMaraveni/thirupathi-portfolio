@@ -1,7 +1,7 @@
 THIRUPATHI MARAVENI — PERSONAL PORTFOLIO
 ======================================
 
-Live Website: https://thirupathi-maraveni-portfolio.netlify.app
+Live Website: https://thirupathi-portfolio-one.vercel.app
 GitHub Repo:  https://github.com/ThirupathiMaraveni/thirupathi-portfolio
 
 Welcome to the source folder for Thirupathi Maraveni's personal portfolio website.
@@ -66,17 +66,15 @@ Nothing needs to be installed—just make sure the assets/ folder stays beside
 index.html.
 
 
-PUBLISHING ONLINE (NETLIFY DROP)
---------------------------------
-Because the portfolio is pure static HTML/CSS/JS, you can publish it in under a
-minute using Netlify Drop (or any static host such as GitHub Pages or Vercel):
+DEPLOYMENT
+----------
+This portfolio is hosted on Vercel (https://thirupathi-portfolio-one.vercel.app)
+and connected to GitHub (https://github.com/ThirupathiMaraveni/thirupathi-portfolio),
+so pushing updates to the main branch automatically triggers a fresh deployment.
 
-1. Ensure the project folder contains index.html and the assets/ directory
-   (extract the ZIP first if you downloaded a compressed archive).
-2. Visit https://app.netlify.com/drop and sign in or create a free account.
-3. Drag and drop the folder onto the upload area on Netlify.
-4. Once deployment finishes, copy the generated live URL.
-5. Open the link on both a laptop and a phone to confirm layout and image loading.
+If you ever want to deploy a static copy manually using Netlify Drop:
+1. Ensure the folder contains index.html and the assets/ directory.
+2. Visit https://app.netlify.com/drop and drag the folder onto the upload area.
 
 
 UPDATING & FINAL CHECKS BEFORE SHARING
@@ -95,7 +93,7 @@ Quick review checklist before sharing or submitting:
 
 CONNECT
 -------
-- Portfolio: https://thirupathi-maraveni-portfolio.netlify.app
+- Portfolio: https://thirupathi-portfolio-one.vercel.app
 - GitHub:    https://github.com/ThirupathiMaraveni
 - LinkedIn:  https://www.linkedin.com/in/thirupathimaraveni
 - Email:     thirupathimaraveni21@gmail.com
