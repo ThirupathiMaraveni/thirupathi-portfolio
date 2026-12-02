@@ -32,6 +32,7 @@ A lightweight, responsive static portfolio built for software engineering and AI
 ```text
 thirupathi-portfolio/
 ├── assets/
+│   ├── favicon.png    # Circular portrait favicon
 │   └── profile.png    # Portrait displayed in the hero section
 ├── index.html         # Single-file responsive site (HTML, CSS, vanilla JS)
 ├── README.md          # GitHub documentation

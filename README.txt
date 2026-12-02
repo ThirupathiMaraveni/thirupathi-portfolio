@@ -25,6 +25,7 @@ Sections in index.html:
 FILES
 -----
 - index.html          Complete responsive portfolio website
+- assets/favicon.png  Circular portrait favicon for browser tabs
 - assets/profile.png  Profile portrait referenced by index.html
 - README.md           Markdown documentation for GitHub
 - README.txt          Plain-text project reference
