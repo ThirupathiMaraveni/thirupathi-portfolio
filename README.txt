@@ -10,8 +10,9 @@ Software Engineering, and AI/ML internship and entry-level job applications.
 
 OVERVIEW
 --------
-Built with semantic HTML5, modern CSS (with light/dark theme support and print
-styles), and minimal vanilla JavaScript—no bundler or runtime dependencies.
+Built with semantic HTML5, modern CSS (with 5 selectable color themes: Ocean Blue,
+Emerald Green, Sunset Coral, Royal Violet, and Midnight Dark, plus print styles),
+and minimal vanilla JavaScript—no bundler or runtime dependencies.
 
 Sections in index.html:
 - Hero & Summary Strip: Role focus, internship availability, quick copy-email

@@ -3,7 +3,7 @@
 **Live Site:** https://thirupathi-portfolio-one.vercel.app  
 **Repository:** https://github.com/ThirupathiMaraveni/thirupathi-portfolio
 
-A lightweight, responsive static portfolio built for web development, software engineering, and AI/ML internship applications. Designed with clean editorial typography, light/dark theme support, print-ready layout, and zero build dependencies.
+A lightweight, responsive static portfolio built for web development, software engineering, and AI/ML internship applications. Designed with clean editorial typography, 5 selectable color themes (Ocean Blue, Emerald Green, Sunset Coral, Royal Violet, and Midnight Dark), print-ready layout, and zero build dependencies.
 
 ---
 
