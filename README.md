@@ -40,6 +40,12 @@ Career recommendation platform that helps users explore suitable career paths.
 
 "Live Demo" (https://career-lens-m1aiuxm37-akhi25.vercel.app/)
 
+Vernacular — Learn in Your Language
+
+AI-powered primary-school teaching assistant that translates lessons and spoken explanations across 21 languages with multi-signal quality verification, teacher review workflows, and BLEU/chrF evaluation.
+
+[Live Demo](https://vernacular-one.vercel.app) · [Source Code](https://github.com/ThirupathiMaraveni/Vernacular---Learn-your-Language)
+
 🌍 Connect With Me
 
 - Portfolio: https://thirupathi-maraveni-portfolio.netlify.app
