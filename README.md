@@ -1,38 +1,54 @@
 # Thirupathi Maraveni — Personal Portfolio
 
-**Live Website (Vercel):** https://thirupathi-portfolio-one.vercel.app
+**Live Site:** https://thirupathi-portfolio-one.vercel.app  
+**Repository:** https://github.com/ThirupathiMaraveni/thirupathi-portfolio
 
-Personal portfolio for Thirupathi Maraveni, a B.Tech Computer Science and Engineering (AI/ML) student at Lovely Professional University, tailored for software engineering and AI/ML internships.
+A lightweight, responsive static portfolio built for software engineering and AI/ML internship applications. Designed with clean editorial typography, light/dark theme support, print-ready layout, and zero build dependencies.
 
-## Overview
-
-- **Hero & Quick Links:** Role summary, internship availability, GitHub, LinkedIn, and direct contact
-- **Selected Work:** Production-deployed projects with live demos and source repositories
-- **Technical Skills:** Languages, web frameworks, AI/ML & databases, and cloud/DevOps tools
-- **Education & Involvement:** Academic timeline and campus activities
-- **Certifications & Contact:** Verified credentials and direct contact options
+---
 
 ## Featured Projects
 
-1. **Vernacular — Learn in Your Language**
-   AI-powered primary-school teaching assistant translating lessons and spoken explanations across 21 languages with a 10-step translation pipeline, multi-signal quality flagging, teacher review workflows, and BLEU/chrF evaluation (`sacrebleu`).
-   - [Live Demo](https://vernacular-one.vercel.app) · [Source Code](https://github.com/ThirupathiMaraveni/Vernacular---Learn-your-Language)
+| Project | Summary | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Vernacular — Learn in Your Language** | Primary-school teaching assistant translating lessons and spoken explanations across 21 languages with a 10-step pipeline, multi-signal quality flags, teacher review workflows, Web Speech studio, and BLEU/chrF evaluation (`sacrebleu`). | React, TypeScript, FastAPI, Python, SQLAlchemy, Tailwind CSS | [Live Demo](https://vernacular-one.vercel.app) · [Source](https://github.com/ThirupathiMaraveni/Vernacular---Learn-your-Language) |
+| **Mendverse AI — Repair Intelligence** | Image-based object identification and damage analysis application powered by the Google Gemini API, generating repair, reuse, and recovery guidance with PDF export and SQLite history. | Python, Streamlit, Google Gemini API, SQLite | [Live Demo](https://mendverse-ai.streamlit.app/) · [Source](https://github.com/ThirupathiMaraveni/MENDVERSE-AI) |
+| **CareerLens — Career Recommendation** | Web application evaluating user profiles and academic interests to recommend relevant career paths through a responsive Flask interface. | Python, Flask, HTML, CSS, Vercel | [Live Demo](https://career-lens-m1aiuxm37-akhi25.vercel.app) · [Source](https://github.com/ThirupathiMaraveni/CareerLens) |
 
-2. **Mendverse AI — Repair Intelligence**
-   Image-based object identification and damage analysis tool powered by the Google Gemini API, generating repair, reuse, and recovery guidance with PDF export and SQLite history.
-   - [Live Demo](https://mendverse-ai.streamlit.app/) · [Source Code](https://github.com/ThirupathiMaraveni/MENDVERSE-AI)
+---
 
-3. **CareerLens — Career Recommendation**
-   Web application evaluating user profiles and academic interests to suggest relevant career paths through a responsive Flask interface.
-   - [Live Demo](https://career-lens-m1aiuxm37-akhi25.vercel.app) · [Source Code](https://github.com/ThirupathiMaraveni/CareerLens)
+## Sections
 
-## Tech Stack
+- **Hero & Overview:** Role summary, internship availability, quick actions (Email, Copy Email, GitHub, LinkedIn), and summary metrics strip.
+- **Selected Work:** Featured architecture breakdown for **Vernacular**, plus **Mendverse AI** and **CareerLens**.
+- **Technical Skills:** Organized across Programming Languages, Web Frameworks & Frontend, AI/ML & Databases, and Cloud/DevOps/CS Core.
+- **About, Education & Involvement:** B.Tech CSE (AI/ML) at Lovely Professional University, academic history, and campus activities.
+- **Certifications & Contact:** Verified credentials (Oracle, Infosys, Infosys Springboard) and direct contact links.
 
-- Static HTML5, CSS3, and vanilla JavaScript (zero build step)
+---
 
-## Connect
+## Repository Structure
 
-- **Portfolio:** https://thirupathi-portfolio-one.vercel.app
-- **GitHub:** https://github.com/ThirupathiMaraveni
-- **LinkedIn:** https://www.linkedin.com/in/thirupathimaraveni
-- **Email:** thirupathimaraveni21@gmail.com
+```text
+thirupathi-portfolio/
+├── assets/
+│   └── profile.png    # Portrait displayed in the hero section
+├── index.html         # Single-file responsive site (HTML, CSS, vanilla JS)
+├── README.md          # GitHub documentation
+└── README.txt         # Plain-text project reference
+```
+
+---
+
+## Local Preview & Deployment
+
+- **Preview locally:** Open `index.html` in any modern browser (keep `assets/` alongside `index.html`).
+- **Deployment:** Connected to Vercel (`https://thirupathi-portfolio-one.vercel.app`). Pushes to `main` deploy automatically with zero build step.
+
+---
+
+## Contact
+
+- **Email:** [thirupathimaraveni21@gmail.com](mailto:thirupathimaraveni21@gmail.com)
+- **LinkedIn:** [linkedin.com/in/thirupathimaraveni](https://www.linkedin.com/in/thirupathimaraveni)
+- **GitHub:** [github.com/ThirupathiMaraveni](https://github.com/ThirupathiMaraveni)

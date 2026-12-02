@@ -1,99 +1,75 @@
 THIRUPATHI MARAVENI — PERSONAL PORTFOLIO
 ======================================
 
-Live Website: https://thirupathi-portfolio-one.vercel.app
-GitHub Repo:  https://github.com/ThirupathiMaraveni/thirupathi-portfolio
+Live Site:   https://thirupathi-portfolio-one.vercel.app
+GitHub Repo: https://github.com/ThirupathiMaraveni/thirupathi-portfolio
 
-Welcome to the source folder for Thirupathi Maraveni's personal portfolio website.
-Built as a lightweight, responsive single-page site with zero build steps or
-external runtime dependencies, it is ready to preview locally in any browser or
-publish directly to a static host.
+Responsive, zero-dependency static portfolio tailored for Software Engineering
+and AI/ML internship and entry-level job applications.
 
 
-ABOUT THE SITE
---------------
-This portfolio presents my background as a B.Tech Computer Science and
-Engineering (AI/ML) student at Lovely Professional University, tailored for
-software engineering and AI/ML internship and entry-level job applications.
+OVERVIEW
+--------
+Built with semantic HTML5, modern CSS (with light/dark theme support and print
+styles), and minimal vanilla JavaScript—no bundler or runtime dependencies.
 
-Sections included in index.html:
-- Hero & Introduction: Role focus, internship availability, quick contact links, and portrait
-- Projects: Production-deployed web and AI applications with live demos and source repos
-- Technical Skills: Languages, web frameworks, AI/ML & databases, and cloud/DevOps tools
-- About & Credentials: Academic background, education timeline, and campus involvement
-- Certifications & Contact: Verified credentials and direct contact options
+Sections in index.html:
+- Hero & Summary Strip: Role focus, internship availability, quick copy-email
+  action, and key profile highlights
+- Selected Work: Featured breakdown of Vernacular plus Mendverse AI and CareerLens
+- Technical Skills: Languages, web frameworks, AI/ML & databases, and Cloud/CS Core
+- About, Education & Involvement: Academic timeline and campus leadership
+- Certifications & Contact: Verified credentials and direct recruiter links
 
 
-FOLDER STRUCTURE
-----------------
-- index.html          Complete responsive portfolio (HTML, embedded CSS, and minimal JS)
-- assets/profile.png  Profile portrait displayed in the hero section
-- README.txt          Documentation, project links, and deployment notes
-
-Note: Always keep the assets/ folder in the same directory as index.html so the
-profile image loads properly.
+FILES
+-----
+- index.html          Complete responsive portfolio website
+- assets/profile.png  Profile portrait referenced by index.html
+- README.md           Markdown documentation for GitHub
+- README.txt          Plain-text project reference
 
 
 FEATURED PROJECTS
 -----------------
 1. Vernacular — Learn in Your Language
-   An AI-powered primary-school teaching assistant that translates lessons and
-   spoken explanations across 21 languages using a 10-step pipeline, multi-signal
-   quality checks, teacher review workflows, speech studio, and BLEU/chrF evaluation.
-   Tech: React, TypeScript, FastAPI, Python, SQLAlchemy, Tailwind CSS
+   AI-powered primary-school teaching assistant translating lessons and spoken
+   explanations across 21 languages with a 10-step pipeline, multi-signal
+   quality checks, teacher review workflows, speech studio, and BLEU/chrF
+   evaluation (sacrebleu).
+   Stack:     React, TypeScript, FastAPI, Python, SQLAlchemy, Tailwind CSS
    Live Demo: https://vernacular-one.vercel.app
    Source:    https://github.com/ThirupathiMaraveni/Vernacular---Learn-your-Language
 
-2. Mendverse AI — Object Identification & Repair Intelligence
-   Identifies objects and analyzes damage from uploaded images using Gemini AI,
-   offering repair, reuse, and recovery guidance with downloadable PDF reports.
-   Tech: Python, Streamlit, Google Gemini API, SQLite
+2. Mendverse AI — Repair Intelligence
+   Image-based object identification and damage analysis tool powered by the
+   Google Gemini API, generating repair, reuse, and recovery guidance with
+   downloadable PDF reports and SQLite history.
+   Stack:     Python, Streamlit, Google Gemini API, SQLite
    Live Demo: https://mendverse-ai.streamlit.app/
    Source:    https://github.com/ThirupathiMaraveni/MENDVERSE-AI
 
-3. CareerLens — Career Recommendation Platform
-   Analyzes user profiles through an interactive web interface to recommend
-   suitable career paths and help users explore opportunities.
-   Tech: Python, Flask, HTML, CSS, Vercel
+3. CareerLens — Career Recommendation
+   Web application evaluating user profiles and academic interests to suggest
+   relevant career paths through a responsive Flask interface.
+   Stack:     Python, Flask, HTML, CSS, Vercel
    Live Demo: https://career-lens-m1aiuxm37-akhi25.vercel.app
    Source:    https://github.com/ThirupathiMaraveni/CareerLens
 
 
-PREVIEWING LOCALLY
-------------------
-Double-click index.html to open it directly in Chrome, Edge, Firefox, or Safari.
-Nothing needs to be installed—just make sure the assets/ folder stays beside
-index.html.
+LOCAL PREVIEW & DEPLOYMENT
+--------------------------
+- Local Preview: Open index.html directly in any modern browser (keep the
+  assets/ directory in the same folder as index.html).
+- Vercel Deployment: Connected to the GitHub repository on branch main.
+  Pushing changes to main automatically updates:
+  https://thirupathi-portfolio-one.vercel.app
 
 
-DEPLOYMENT
-----------
-This portfolio is hosted on Vercel (https://thirupathi-portfolio-one.vercel.app)
-and connected to GitHub (https://github.com/ThirupathiMaraveni/thirupathi-portfolio),
-so pushing updates to the main branch automatically triggers a fresh deployment.
-
-If you ever want to deploy a static copy manually using Netlify Drop:
-1. Ensure the folder contains index.html and the assets/ directory.
-2. Visit https://app.netlify.com/drop and drag the folder onto the upload area.
-
-
-UPDATING & FINAL CHECKS BEFORE SHARING
---------------------------------------
-Whenever you want to add a new project, certification, or update text:
-1. Edit index.html directly in your code editor.
-2. Save the file, preview it locally, and redeploy the folder.
-
-Quick review checklist before sharing or submitting:
-- Proofread all bio text, dates, and project descriptions for accuracy.
-- Verify that every certification and achievement listed is current and genuine.
-- Click through all email, phone, LinkedIn, GitHub, and live project demo links.
-- Confirm the mobile navigation menu and layout look clean on smaller screens.
-- Save your live portfolio URL and a screenshot in your submission/Drive folder if needed.
-
-
-CONNECT
+CONTACT
 -------
 - Portfolio: https://thirupathi-portfolio-one.vercel.app
 - GitHub:    https://github.com/ThirupathiMaraveni
 - LinkedIn:  https://www.linkedin.com/in/thirupathimaraveni
 - Email:     thirupathimaraveni21@gmail.com
+- Phone:     +91 85009 08048
